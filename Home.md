@@ -1,1 +1,1 @@
-hi
+Bienvenidos al wiki del Unamiga
