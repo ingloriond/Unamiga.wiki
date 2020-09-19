@@ -24,7 +24,7 @@ Arcades:
 --------------------------------
 * 1941 Counter Attack
 * 1942
-* 1943
+* 1943 The Battle of Midway
 * Alibaba
 * Amidar
 * Armored Car
