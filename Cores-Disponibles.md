@@ -1,4 +1,4 @@
-Bueno, el Unamiga ha tenido un crecimiento en cores exponencial desde la incorporación de Fernando Mosquera @benitoss [[https://github.com/benitoss]]  y Jose Manuel @delgrom. Sin olvidarnos de Joseba (jepalza) ni de @NeuroRulez [[https://github.com/neurorulez]]. Desde ordenadores de 8 bits, 16 bits como arcades clásicos y CPS1. Han sido portados de Fpgas ya existentes como MC2 de Victor Trucco, Mist o MISter.
+Bueno, el Unamiga ha tenido un crecimiento en cores exponencial desde la incorporación de Fernando Mosquera @benitoss [[https://github.com/benitoss]]  y Jose Manuel @delgrom. Sin olvidarnos de Joseba (jepalza) ni de @NeuroRulez [[https://github.com/neurorulez]]. Desde ordenadores de 8 bits, 16 bits como arcades clásicos y CPS1. Han sido portados de Fpgas ya existentes como MC2 de Victor Trucco, Mist o MISTer.
 Lista de Cores disponibles:
 
 Ordenadores:
