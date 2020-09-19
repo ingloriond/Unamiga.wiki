@@ -1,7 +1,7 @@
 Bueno, el Unamiga ha tenido un crecimiento en cores exponencial desde la incorporación de Fernando Mosquera @benitoss [[https://github.com/benitoss]]  y Jose Manuel @delgrom. Sin olvidarnos de Joseba (jepalza) ni de @NeuroRulez [[https://github.com/neurorulez]]. Desde ordenadores de 8 bits, 16 bits como arcades clásicos y CPS1. Han sido portados de Fpgas ya existentes como MC2 de Victor Trucco, Mist o MISTer.
 Lista de Cores disponibles:
 
-Ordenadores:
+Ordenadores: [Cores](https://github.com/ingloriond/Unamiga/tree/master/Cores/Ordenadores)
 --------------------------------
 * Amstrad CPC 464
 * Apple IIe
@@ -13,14 +13,14 @@ Ordenadores:
 * ZX_NEXT / ZX_NEXT 2MB (Requiere Addon)
 * u16_zx128k + EAR
 
-Consolas:
+Consolas: [Cores](https://github.com/ingloriond/Unamiga/tree/master/Cores/Consolas)
 --------------------------------
 * CBS Colecovision
 * Intellivision
 * Sega Master System
 * Super Nintendo
 
-Arcades:
+Arcades: [Cores](https://github.com/ingloriond/Unamiga/tree/master/Cores/Arcades)
 --------------------------------
 * 1941 Counter Attack
 * 1942
