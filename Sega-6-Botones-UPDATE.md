@@ -7,3 +7,6 @@ El pin **T13**, que inicialmente estaba para la señal **joyX_p7_o** ha tenido q
 Gracias a A. Villena por la modificación del addon y a F. Mosquera por el port del core de Spectrum Next al Unamiga.
 
   ![joyx_p7_0_en_R12.jpg](http://www.forofpga.es/download/file.php?id=673)joyx_p7_0_en_R12.jpg 
+
+
+## Tutorial por Lui sal @luixyto [Tutorial Original](https://github.com/ingloriond/Unamiga/wiki/8.-Sega-6-Botones)
