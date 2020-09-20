@@ -1,0 +1,1 @@
+# Si vas a instalar el MC 2 MB lee esto!!! [UPDATE](https://github.com/ingloriond/Unamiga/wiki/Sega-6-Botones-UPDATE)
