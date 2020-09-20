@@ -1,5 +1,6 @@
 ## Fix para tener sonido estéreo por el adaptador Scart
  por Antonio Villena @antoniovillena | [Antonio Villena Store](https://www.antoniovillena.es/store)
+#### fuente: [[http://www.forofpga.es/viewtopic.php?f=141&t=36]]
  
 Si tienes la placa v2, que es la que se ve en la siguiente foto que lleva el logo de UnAmiga serigrafiado, tan solo es hacer el puente que se ve en la 
 
