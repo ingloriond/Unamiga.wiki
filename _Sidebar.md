@@ -17,7 +17,8 @@
 > * Multicore 2 MB
 
 * Addons
-> * Sega 6 Botones
+> [Sega 6 Botones](https://github.com/ingloriond/Unamiga/wiki/8.-Sega-6-Botones)
+> [Sega 6 Botones MC 2 MB]
 > * DAC I2S
 
 * Fixes
