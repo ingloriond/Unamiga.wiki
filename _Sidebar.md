@@ -8,7 +8,7 @@
 ----------------------------------------------------
 > [Tipos de multicore](https://github.com/ingloriond/Unamiga/wiki/2.--Multicores-desarrollados-por-la-comunidad)
 > * [David Carrión](https://github.com/ingloriond/Unamiga/wiki/3.-David-Carri%C3%B3n-Multicore)
-> * [Fernando Mosquera](https://github.com/ingloriond/Unamiga/wiki/6.-Fernando-Mosquera)
+> * [Fernando Mosquera](https://github.com/ingloriond/Unamiga/wiki/5.-Fernando-Mosquera)
 
 **Cores Disponibles**
 -----------------------------------------------------
