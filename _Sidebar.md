@@ -4,7 +4,7 @@
 
 * [Características Fpga](https://github.com/ingloriond/Unamiga/wiki/1.--Unamiga)
 
-**Multicores desarrollador por la Comunidad**
+### Multicores desarrollados por la Comunidad
 ----------------------------------------------------
 > [Tipos de multicore](https://github.com/ingloriond/Unamiga/wiki/2.--Multicores-desarrollados-por-la-comunidad)
 > * [David Carrión] 
