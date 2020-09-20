@@ -7,7 +7,9 @@ Fuente: [[http://www.forofpga.es/viewtopic.php?t=264]]
 Con este core podemos actualizar o grabar el firmware de la STM32 desde nuestro propio UnAmiga y sin necesidad de adaptador USB-TLL o ST-LINK
 Se basa en el mismo sistema del Multicore 2 de Victor Trucco adaptado a nuestra FPGA.
 Codigo fuente extraido del GitLAb de Victor Trucco para su maquina Multicore 2
-https://gitlab.com/victor.trucco/Multic ... /_Updater
+
+[[https://gitlab.com/victor.trucco/Multicore/tree/master/_Updater]]
+
 Lo primero queria agradecer publicamente a victor Trucco su brillante desarrollo y su ayuda.
 
 NOTA: Para poder usar este actualizador/instalador de firmware de la STM32 necesitais disponer del addon de SRAM
