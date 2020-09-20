@@ -1,1 +1,0 @@
-prihge  de muorodpdf
