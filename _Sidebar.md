@@ -13,7 +13,7 @@
 **Hardware**
 ----------------------------------------------------
 * Multicore
-> * Multicore
+> * [Multicore](https://github.com/ingloriond/Unamiga/wiki/7.-Multicore)
 > * Multicore 2 MB
 
 * Addons
