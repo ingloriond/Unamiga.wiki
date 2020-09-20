@@ -10,6 +10,19 @@
 > * [David Carrión](https://github.com/ingloriond/Unamiga/wiki/3.-David-Carri%C3%B3n-Multicore)
 > * [Fernando Mosquera](https://github.com/ingloriond/Unamiga/wiki/5.-Fernando-Mosquera)
 
+**Hardware**
+----------------------------------------------------
+* Multicore
+> * Multicore
+> * Multicore 2 MB
+
+* Addons
+> * Sega 6 Botones
+> * DAC I2S
+
+* Fixes
+> * Fix sonido estéreo adaptador Scart
+
 **Cores Disponibles**
 -----------------------------------------------------
 * [Cores](https://github.com/ingloriond/Unamiga/wiki/9.--Cores-Disponibles)
