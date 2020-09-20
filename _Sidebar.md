@@ -23,7 +23,7 @@
 > * [Caja Externa I2S](https://github.com/ingloriond/Unamiga/wiki/Caja-Externa-I2S)
 
 * Fixes
-> * Fix sonido estéreo adaptador Scart
+> * [Fix sonido estéreo adaptador Scart](https://github.com/ingloriond/Unamiga/wiki/Fix-Audio-Scart)
 
 **Programación/Flash**
 > * Flashear Unamiga(no MC)
