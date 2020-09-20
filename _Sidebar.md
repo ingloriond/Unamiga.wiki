@@ -18,7 +18,7 @@
 
 * Addons
 > [Sega 6 Botones](https://github.com/ingloriond/Unamiga/wiki/8.-Sega-6-Botones)
-> [Sega 6 Botones MC 2 MB]
+> [Sega 6 Botones MC2MB]
 > * DAC I2S
 
 * Fixes
