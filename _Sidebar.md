@@ -2,7 +2,7 @@
 ----------------------------------------------------
 * [Unamiga](https://github.com/ingloriond/Unamiga/wiki)
 
-* [Características Fpga](https://github.com/ingloriond/Unamiga/wiki/1.--Unamiga)
+* [Características Fpga](https://github.com/ingloriond/Unamiga/wiki/1.--Caracter%C3%ADsticas)
 
 **Multicores desarrollados por la Comunidad**
 ----------------------------------------------------
