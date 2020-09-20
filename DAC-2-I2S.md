@@ -21,3 +21,6 @@ Para usuarios con MC usar el core UnAmiga_MIST_AGA_I2S.rbf usuarios sin MC UnAmi
 ![ES9023](https://user-images.githubusercontent.com/31018768/83967489-3dab9c00-a8c2-11ea-864e-163e48195298.jpg)
 
 ![Esquema CS4344 y PCM5102](https://user-images.githubusercontent.com/31018768/83967494-55832000-a8c2-11ea-8d66-49dc219cf3b8.jpg)
+
+
+## Caja externa para I2S por Lui Sal @luixyto [I2SExternal](https://github.com/ingloriond/Unamiga/wiki/Caja-Externa-I2S)
