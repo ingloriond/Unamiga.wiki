@@ -1,5 +1,9 @@
-Multicore Amiga: STM32 Updater V105
+### Multicore Amiga: STM32 Updater V105
+
 Mensaje por benitoss
+
+Fuente: [[http://www.forofpga.es/viewtopic.php?t=264]]
+
 Con este core podemos actualizar o grabar el firmware de la STM32 desde nuestro propio UnAmiga y sin necesidad de adaptador USB-TLL o ST-LINK
 Se basa en el mismo sistema del Multicore 2 de Victor Trucco adaptado a nuestra FPGA.
 Codigo fuente extraido del GitLAb de Victor Trucco para su maquina Multicore 2
@@ -56,12 +60,9 @@ Reinicamos y ya esta hecho
 
 Aqui teneis los archivos necesarios:
 
-Actualizador del firmware del STM32 a la version 1.01
-STM32_Updater_V101.zip
-(196.94 KiB) Descargado 130 veces
 Actualizador del firmware del STM32 a la version 1.05 (ATENCION: Solo compatible con el CORE v.103)
-STM32_Updater_V105.zip
-(199.65 KiB) Descargado 99 veces
+[STM32_Updater_V105.zip](https://github.com/ingloriond/Unamiga/tree/master/ActualizacionMulticore/STM32_Updater_V105.zip)
+
 
 Que lo disfruteis
 Saludos
