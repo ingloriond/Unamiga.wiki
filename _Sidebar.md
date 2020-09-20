@@ -26,6 +26,8 @@
 **Programación/Flash**
 > * Flashear Unamiga(no MC)
 > * Flashear Multicore STM32
+> * Conversión sof to rbf
+> * Conversión soft to jic
 
 **Cores Disponibles**
 -----------------------------------------------------
