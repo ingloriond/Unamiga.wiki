@@ -23,6 +23,10 @@
 * Fixes
 > * Fix sonido estéreo adaptador Scart
 
+**Programación/Flash**
+> * Flashear Unamiga(no MC)
+> * Flashear Multicore STM32
+
 **Cores Disponibles**
 -----------------------------------------------------
 * [Cores](https://github.com/ingloriond/Unamiga/wiki/9.--Cores-Disponibles)
