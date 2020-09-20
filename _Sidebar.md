@@ -20,6 +20,7 @@
 > * [Sega 6 Botones](https://github.com/ingloriond/Unamiga/wiki/8.-Sega-6-Botones)
 > * [Sega 6 Botones MC2MB](https://github.com/ingloriond/Unamiga/wiki/Sega-6-Botones-UPDATE)
 > * [DAC I2S](https://github.com/ingloriond/Unamiga/wiki/DAC-2-I2S)
+> * [Caja Externa I2S](https://github.com/ingloriond/Unamiga/wiki/Caja-Externa-I2S)
 
 * Fixes
 > * Fix sonido estéreo adaptador Scart
