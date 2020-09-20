@@ -26,7 +26,7 @@
 > * [Fix sonido estéreo adaptador Scart](https://github.com/ingloriond/Unamiga/wiki/Fix-Audio-Scart)
 
 **Programación/Flash**
-> * Flashear Unamiga(no MC)
+> * [Flashear Unamiga(no MC)](https://github.com/ingloriond/Unamiga/wiki/Flashear-Unamiga(No-MC))
 > * [Flashear Multicore STM32](https://github.com/ingloriond/Unamiga/wiki/Flashear-MC-STM32)
 > * Conversión sof to rbf
 > * Conversión soft to jic
