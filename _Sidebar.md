@@ -7,7 +7,7 @@
 **Multicores desarrollados por la Comunidad**
 ----------------------------------------------------
 > [Tipos de multicore](https://github.com/ingloriond/Unamiga/wiki/2.--Multicores-desarrollados-por-la-comunidad)
-> * [David Carrión] 
+> * [David Carrión](https://github.com/ingloriond/Unamiga/wiki/3.-David-Carri%C3%B3n-Multicore)
 > * [Monstromio] 
 > * [Fernando Mosquera]
 
