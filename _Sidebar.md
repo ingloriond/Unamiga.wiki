@@ -13,6 +13,6 @@
 
 **Cores Disponibles**
 -----------------------------------------------------
-* [Cores](https://github.com/ingloriond/Unamiga/wiki/5.--Cores-Disponibles)
+* [Cores](https://github.com/ingloriond/Unamiga/wiki/9.--Cores-Disponibles)
 
 
