@@ -29,7 +29,7 @@
 > * [Flashear Unamiga(no MC)](https://github.com/ingloriond/Unamiga/wiki/Flashear-Unamiga(No-MC))
 > * [Flashear Multicore STM32](https://github.com/ingloriond/Unamiga/wiki/Flashear-MC-STM32)
 > * Conversión sof to rbf
-> * Conversión soft to jic
+> * [Conversión soft to jic](https://github.com/ingloriond/Unamiga/wiki/Conversi%C3%B3n-sof-to-jic)
 
 **Cores Disponibles**
 -----------------------------------------------------
