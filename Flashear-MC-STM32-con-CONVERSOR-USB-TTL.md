@@ -31,7 +31,7 @@ damos a siguiente y comienza el flasheo
 
 ![5](https://user-images.githubusercontent.com/31018768/94744772-d5555e80-0379-11eb-8604-3d34620e45bb.png)
 
-si todo ha salido bien habremos tenido exito y no saldra todo ok
+si todo ha salido bien habremos tenido éxito y nos saldrá todo ok
 
 ![6](https://user-images.githubusercontent.com/31018768/94744818-e7370180-0379-11eb-9cb3-361578a7a9d7.png)
 
