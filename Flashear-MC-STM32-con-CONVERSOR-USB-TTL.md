@@ -7,7 +7,7 @@ Debemos conectar los pines de comunicación del conversor USB-TTL (TX y RX) a lo
 ![esquema](https://user-images.githubusercontent.com/31018768/94743418-a4742a00-0377-11eb-8361-be0e73b2de7f.jpg)
 ![pequeño](https://user-images.githubusercontent.com/31018768/94743605-f1580080-0377-11eb-972f-9bf51fc05f83.jpg)
 
-Ahora debemos mover el jumper Boot0 para poner el stm32 en modo programación(HIGH), después de programarlo habrá que volver el jumper a la izquierda(LOW)
+Ahora debemos mover el jumper Boot0 para poner el stm32 en modo programación(HIGH)
 
 ![programar-stm32-arduino-jumpers](https://user-images.githubusercontent.com/31018768/94743730-2d8b6100-0378-11eb-95a5-af0847d47ea7.jpg)
 
@@ -34,6 +34,8 @@ damos a siguiente y comienza el flasheo
 si todo ha salido bien habremos tenido éxito y nos saldrá todo ok
 
 ![6](https://user-images.githubusercontent.com/31018768/94744818-e7370180-0379-11eb-9cb3-361578a7a9d7.png)
+
+Importante!! Después de la programación, antes de apagarlo habrá que volver el jumper a la izquierda(LOW)
 
 Suerte!!!!
 
