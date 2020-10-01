@@ -35,7 +35,7 @@ si todo ha salido bien habremos tenido éxito y nos saldrá todo ok
 
 ![6](https://user-images.githubusercontent.com/31018768/94744818-e7370180-0379-11eb-9cb3-361578a7a9d7.png)
 
-Importante!! Después de la programación, antes de apagarlo habrá que volver el jumper a la izquierda(LOW)
+### Importante!! Después de la programación, antes de apagarlo habrá que volver el jumper a la izquierda(LOW)
 
 Suerte!!!!
 
