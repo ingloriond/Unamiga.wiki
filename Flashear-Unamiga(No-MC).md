@@ -6,6 +6,8 @@ Fuente original: [[http://forofpga.es/viewtopic.php?f=140&t=8]]
 
 Debes de tener un grabador USB-Blaster e instalar el programador del Quartus. El programador, se puede usar el módulo independiente, no es necesario instalar el Quartus 17.1 completo.La versión "standalone" la podeis encontrar aqui [[https://www.altera.com/downloads/software/prog-software/121.html]]
 
+## Importante, además del USB-Blaster debes tener alimentada la PPGA, si no dará error
+
 Ahora, para grabar, tenemos dos posibilidades, bien en modo "volátil" o "permanente". EL volátil, lo mete en la RAM de la FPGA, y al apagar se pierde. Es muy rápido de grabar, solo 5 segundos, y es ideal si vas a estar cambiando de cores (por ejemplo, el otro core que tengo preparado, el del Next186)
 Pero entiendo que querréis el permanente, que lo graba en la flash especial "EPCQ64". Este proceso tarda unos 30 segundos.
 
