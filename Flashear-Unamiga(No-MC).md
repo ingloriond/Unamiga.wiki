@@ -4,7 +4,7 @@ por jepalza
 
 Fuente original: [[http://forofpga.es/viewtopic.php?f=140&t=8]]
 
-Debes de tener un grabador USB-Blaster e instalar el programador del Quartus. El programador, se puede usar el módulo independiente, no es necesario instalar el Quartus 12.1 completo. La versión "standalone" la podéis encontrar aquí [[https://www.altera.com/downloads/software/prog-software/121.html]]. Muchos usuarios reportan que al instalar el Quartus no les crea los accesos directos en el escritorio. La ubicación standard es la siguiente C:\altera\12.1\qprogrammer\bin\quartus_pgmw.exe
+Debes de tener un grabador USB-Blaster e instalar el programador del Quartus. El programador, se puede usar el módulo independiente, no es necesario instalar el Quartus 12.1 completo. La versión "standalone" la podéis encontrar aquí [[https://www.filehosting.org/file/details/900081/QuartusProgrammerSetup-12.1_177-windows.exe]]. Muchos usuarios reportan que al instalar el Quartus no les crea los accesos directos en el escritorio. La ubicación standard es la siguiente C:\altera\12.1\qprogrammer\bin\quartus_pgmw.exe
 
 ## Importante, además del USB-Blaster debes tener alimentada la FPGA, si no dará error
 
