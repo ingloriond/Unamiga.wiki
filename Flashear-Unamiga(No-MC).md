@@ -1,4 +1,4 @@
-## Como grabar cores en el UnAmiga
+## Como grabar cores en el UnAmiga (EP4CE22)
 
 por jepalza
 
