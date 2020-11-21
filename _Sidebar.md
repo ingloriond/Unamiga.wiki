@@ -14,7 +14,7 @@
 ----------------------------------------------------
 * Multicore
 > * [Multicore](https://github.com/ingloriond/Unamiga/wiki/7.-Multicore)
-> * Multicore 2 MB
+> * [Multicore 2 MB](https://github.com/ingloriond/Unamiga/wiki/7.-Multicore-2-MB)
 
 * Addons
 > * [Sega 6 Botones](https://github.com/ingloriond/Unamiga/wiki/8.-Sega-6-Botones)
