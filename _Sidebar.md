@@ -31,6 +31,7 @@
 > * [Flashear STM32 con USB TTL](https://github.com/ingloriond/Unamiga/wiki/Flashear-MC-STM32-con-CONVERSOR-USB-TTL)
 > * [Conversión sof to rbf](https://github.com/ingloriond/Unamiga/wiki/Conversi%C3%B3n-sof-to-rbf)
 > * [Conversión soft to jic](https://github.com/ingloriond/Unamiga/wiki/Conversi%C3%B3n-sof-to-jic)
+> * [Configuración del servidor pppd Unamiga](https://github.com/ingloriond/Unamiga/wiki/Configuraci%C3%B3n-del-servidor-pppd-Unamiga)
 
 **Cores Disponibles**
 -----------------------------------------------------
