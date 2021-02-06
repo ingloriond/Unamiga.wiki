@@ -1,4 +1,4 @@
-## Convirtiendo .sof a .jic en Intel Quartus Prime
+## Convirtiendo .sof a .rbf en Intel Quartus Prime
 por Alejandro González @ingloriond
 
 1 En el menú Archivo, seleccione Convert Programming Files.
